@@ -3,7 +3,7 @@
 Página institucional desenvolvida para a **Padaria Plus**, apresentando a história da padaria, seus produtos artesanais (pães e bolos) e informações de contato e funcionamento.
 
 ## 🌐 Acesse o projeto online
-🔗 padaria-plus-ecru.vercel.app 
+🔗 [padaria-plus-ecru.vercel.app](https://padaria-plus-ecru.vercel.app)
 
 ## 🛠️ Tecnologias utilizadas
 - **HTML5** — estrutura semântica da página e navegação por âncoras (`Sobre`, `Produtos`, `Contato`)
